@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أمانك | وعيك يحميك</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="index.html"><span class="brand-mark">⌑</span> أمانك</a>
+  <nav class="links" id="navLinks"><a href="index.html" class="active">الرئيسية</a><a href="scan.html">افحص رسالة</a><a href="features.html">خدماتنا</a><a href="tips.html">نصائح الأمان</a><a href="contact.html">تواصل معنا</a></nav>
+  <button class="btn primary" onclick="openModal()">دخول المستخدم</button>
+  <button class="menu" onclick="toggleMenu()" aria-label="فتح القائمة">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <span class="eyebrow">● منصة للتوعية والحماية الرقمية</span>
+   <h1>خلك واعي.. <span>وخلك بأمان</span></h1>
+   <p>أمانك يساعدك تتعرّف على أساليب الاحتيال الإلكتروني، وتفحص الرسائل المشبوهة، وتتخذ قرارات رقمية أكثر أمانًا.</p>
+   <div class="hero-actions"><a class="btn primary" href="scan.html">افحص رسالة الآن ←</a><a class="btn light" href="features.html">اكتشف خدماتنا</a></div>
+   <div class="trust"><span>وعي رقمي أسهل</span><span>خطوات واضحة</span><span>خصوصيتك أولاً</span></div>
+  </div>
+  <div class="visual" aria-label="رمز درع الحماية"><div class="orb"><div class="shield">✓</div></div><div class="float-card fc1">حماية رقمية<small>ابدأ بالتحقق قبل الضغط</small></div><div class="float-card fc2">وعي + انتباه<small>قرارك يصنع الفرق</small></div></div>
+ </div>
+</section>
+</main>
+<footer><div class="container foot"><a class="brand" href="index.html" style="color:white"><span class="brand-mark">⌑</span> أمانك</a><small>© 2026 أمانك — وعيك يحميك</small><small>منصة توعوية للأمان الرقمي</small></div></footer>
+<div class="modal-backdrop" id="loginModal" onclick="backdropClose(event)"><div class="modal"><button class="close" onclick="closeModal()">×</button><h3>مرحبًا بك في أمانك</h3><p style="color:var(--muted);font-size:14px">واجهة دخول تجريبية للمشروع.</p><form onsubmit="login(event)"><div class="field"><label for="loginEmail">البريد الإلكتروني</label><input id="loginEmail" type="email" required placeholder="name@example.com"></div><div class="field"><label for="loginPass">كلمة المرور</label><input id="loginPass" type="password" required minlength="4" placeholder="أدخل كلمة المرور"></div><button class="btn primary" style="width:100%" type="submit">دخول</button></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
